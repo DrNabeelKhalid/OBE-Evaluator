@@ -1,8 +1,9 @@
 // Service Worker for OBE-ICAS EED PWA
-const CACHE_NAME = 'obe-icas-v16';
+const CACHE_NAME = 'obe-icas-v18';
 const ASSETS = [
   '../index.html',
   '../css/custom.css',
+  '../css/theme.css',
   '../js/constants.js',
   '../js/gemini.js',
   '../js/pdf-export.js',
